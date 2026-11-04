@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-03T11:59:51Z",
+  "generated": "2026-11-04T13:55:54Z",
   "image": "retroassembly",
   "tags": {
     "latest": {
       "app_version": "v7.260719.1051",
       "arch": "amd64",
-      "generated": "2026-11-03T11:59:07Z",
+      "generated": "2026-11-04T13:55:07Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -396,7 +396,7 @@
               "APACHE20"
             ],
             "name": "simdjson",
-            "version": "5.0.5"
+            "version": "5.1.0"
           },
           {
             "licenses": [
