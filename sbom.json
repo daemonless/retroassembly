@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-04T13:55:54Z",
+  "generated": "2026-11-13T23:43:17Z",
   "image": "retroassembly",
   "tags": {
     "latest": {
       "app_version": "v7.260719.1051",
       "arch": "amd64",
-      "generated": "2026-11-04T13:55:07Z",
+      "generated": "2026-11-13T23:42:37Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -388,7 +388,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.0"
           },
           {
             "licenses": [
@@ -396,7 +396,7 @@
               "APACHE20"
             ],
             "name": "simdjson",
-            "version": "5.1.0"
+            "version": "5.1.1"
           },
           {
             "licenses": [
